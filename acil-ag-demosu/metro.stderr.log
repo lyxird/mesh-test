@@ -1,0 +1,1 @@
+[33m[1mwarn[22m[39m [0mPackage [1m@offline-mesh/react-native[22m contains invalid configuration: [1m"dependency.platforms.ios.podspecPath" is not allowed[22m. Please verify it's properly linked using "npx react-native config" command and contact the package maintainers about this.[0m

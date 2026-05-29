@@ -1,0 +1,17 @@
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\bin\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.exe
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\bin\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.deps.json
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\bin\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.runtimeconfig.json
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\bin\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.dll
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\bin\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.pdb
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\bin\Debug\net8.0-windows10.0.19041.0\Microsoft.Windows.SDK.NET.dll
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\bin\Debug\net8.0-windows10.0.19041.0\WinRT.Runtime.dll
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.AssemblyInfoInputs.cache
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.AssemblyInfo.cs
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.csproj.CoreCompileInputs.cache
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\pc-mesh-.436121C6.Up2Date
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.dll
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\refint\pc-mesh-helper.dll
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.pdb
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\pc-mesh-helper.genruntimeconfig.cache
+C:\Users\bilgehan\Documents\ble-mesh\pc-mesh-helper\obj\Debug\net8.0-windows10.0.19041.0\ref\pc-mesh-helper.dll

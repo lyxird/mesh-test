@@ -1,0 +1,36 @@
+
+Welcome to React Native v0.85
+Starting dev server on http://localhost:8081
+
+
+                        ▒▒▓▓▓▓▒▒
+                     ▒▓▓▓▒▒░░▒▒▓▓▓▒
+                  ▒▓▓▓▓░░░▒▒▒▒░░░▓▓▓▓▒
+                 ▓▓▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▓
+                 ▓▓░░░░░▒▓▓▓▓▓▓▒░░░░░▓▓
+                 ▓▓░░▓▓▒░░░▒▒░░░▒▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▒▒▒▒▓▓▓▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▓▓▓▓▓▓▓▓▒░░▓▓
+                 ▓▓▒░░▒▒▓▓▓▓▓▓▓▓▒░░░▒▓▓
+                  ▒▓▓▓▒░░░▒▓▓▒░░░▒▓▓▓▒
+                     ▒▓▓▓▒░░░░▒▓▓▓▒
+                        ▒▒▓▓▓▓▒▒
+
+
+                Welcome to Metro v0.84.4
+              Fast - Scalable - Integrated
+
+
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.js 
+ ERROR  index.js: Cannot find module '../package.json'
+Require stack:
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\babel.config.js
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\node_modules\@babel\core\lib\config\files\module-types.js
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\node_modules\@babel\core\lib\config\files\configuration.js
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\node_modules\@babel\core\lib\config\files\index.js
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\node_modules\@babel\core\lib\index.js
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\node_modules\metro-transform-worker\src\index.js
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\node_modules\metro\src\DeltaBundler\Worker.flow.js
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\node_modules\metro\src\DeltaBundler\Worker.js
+- C:\Users\bilgehan\Documents\ble-mesh\acil-ag-demosu\node_modules\jest-worker\build\workers\processChild.js

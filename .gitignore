@@ -1,0 +1,15 @@
+# Android build outputs
+**/android/app/.cxx/
+**/android/app/build/
+**/android/.gradle/
+**/.ninja_log
+**/.ninja_deps
+
+# JavaScript / Node / Yarn
+node_modules/
+.yarn/
+.pnp.*
+
+# Ruby / Bundler (iOS tarafı için)
+.bundle/
+vendor/bundle/
